@@ -161,7 +161,7 @@
   },
   "flairandapprove": {
     "name": "Update flair, Approve user and Approve post",
-    "version": "0.0.45"
+    "version": "0.0.47"
   },
   "scoreboard-app": {
     "name": "Soccer Scoreboard App",
