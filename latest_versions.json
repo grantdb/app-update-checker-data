@@ -329,7 +329,7 @@
   },
   "ranker-app": {
     "name": "Interactive Posts",
-    "version": "0.0.160"
+    "version": "0.0.165"
   },
   "ratelimit-bot": {
     "name": "ratelimit-bot",
