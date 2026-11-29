@@ -1121,7 +1121,7 @@
   },
   "link-scheduler": {
     "name": "Scheduler",
-    "version": "1.0.11"
+    "version": "1.0.14"
   },
   "hestia-listens": {
     "name": "Hestia",
