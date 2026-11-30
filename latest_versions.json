@@ -1273,7 +1273,7 @@
   },
   "nhl-goalpost": {
     "name": "nhl-goalpost",
-    "version": "3.87.1"
+    "version": "3.100.2"
   },
   "huddle-mod": {
     "name": "Huddle",
@@ -1545,7 +1545,7 @@
   },
   "cfb-scores": {
     "name": "CFB Scoreboard App",
-    "version": "0.0.90"
+    "version": "0.0.95"
   },
   "fairgiveaway": {
     "name": "fairgiveaway",
