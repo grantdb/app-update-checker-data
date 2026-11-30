@@ -737,7 +737,7 @@
   },
   "mapmakerapp": {
     "name": "Map Maker App",
-    "version": "0.4.45"
+    "version": "0.4.48"
   },
   "subcard": {
     "name": "SubCard",
@@ -2081,7 +2081,7 @@
   },
   "ncaa-scores": {
     "name": "NCAA Basketball Scoreboard",
-    "version": "0.0.35"
+    "version": "0.0.44"
   },
   "financecalculator": {
     "name": "Finance Calculator",
