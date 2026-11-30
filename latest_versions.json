@@ -1961,7 +1961,7 @@
   },
   "namescore": {
     "name": "NameScore  Live Football / Soccer Scores &amp; Match Threads",
-    "version": "0.0.42"
+    "version": "0.0.45"
   },
   "comment-daemon": {
     "name": "Comment Daemon",
@@ -2004,7 +2004,7 @@
     "version": "0.1.2"
   },
   "adv-auto-moderator": {
-    "name": "AutoModerator",
+    "name": "Automod ADV",
     "version": "0.0.6"
   },
   "pinned-hub": {
