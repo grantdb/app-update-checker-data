@@ -3854,5 +3854,9 @@
   "subredit-guessr": {
     "name": "subredit-guessr",
     "version": "0.0.8"
+  },
+  "miroh-lab": {
+    "name": "miroh-lab",
+    "version": "0.0.3"
   }
 }
