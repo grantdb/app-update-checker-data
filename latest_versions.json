@@ -1741,7 +1741,7 @@
   },
   "pwhl-goalpost": {
     "name": "pwhl-goalpost",
-    "version": "3.93.1"
+    "version": "3.100.4"
   },
   "mochi-mochi-donuts": {
     "name": "Mochi Mochi Donuts",
@@ -2517,7 +2517,7 @@
   },
   "sublounge": {
     "name": "SubLounge",
-    "version": "0.0.24"
+    "version": "0.0.31"
   },
   "albus-dunbledore": {
     "name": "Albus Dumbledore Bot",
