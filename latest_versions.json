@@ -1977,7 +1977,7 @@
   },
   "logiclens-stu": {
     "name": "Stu Steelman",
-    "version": "0.0.28"
+    "version": "0.0.33"
   },
   "trove-daily": {
     "name": "Trove: Daily Personality Game",
@@ -3858,5 +3858,9 @@
   "miroh-lab": {
     "name": "miroh-lab",
     "version": "0.0.3"
+  },
+  "no-necro": {
+    "name": "Anti-Necroposting",
+    "version": "0.0.2"
   }
 }
