@@ -3870,5 +3870,9 @@
   "no-silent-removals": {
     "name": "No Silent Removals",
     "version": "0.0.26"
+  },
+  "qkiya-links": {
+    "name": "Links by Qkiya",
+    "version": "0.0.4"
   }
 }
