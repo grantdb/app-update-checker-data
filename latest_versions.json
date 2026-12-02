@@ -3866,5 +3866,9 @@
   "pl---content": {
     "name": "pl-content",
     "version": "0.0.13"
+  },
+  "no-silent-removals": {
+    "name": "No Silent Removals",
+    "version": "0.0.26"
   }
 }
