@@ -3301,7 +3301,7 @@
   },
   "game-aint-real": {
     "name": "AIn&#39;t Real",
-    "version": "2.6.1"
+    "version": "2.7.0"
   },
   "match-fixing": {
     "name": "match-fixing",
@@ -3473,7 +3473,7 @@
   },
   "devvitappfinder": {
     "name": "AppFinder",
-    "version": "1.0.24"
+    "version": "1.0.26"
   },
   "communitydash": {
     "name": "CommunityDash",
@@ -3862,5 +3862,9 @@
   "no-necro": {
     "name": "Anti-Necroposting",
     "version": "0.0.2"
+  },
+  "pl---content": {
+    "name": "pl-content",
+    "version": "0.0.13"
   }
 }
