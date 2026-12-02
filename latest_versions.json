@@ -2417,7 +2417,7 @@
   },
   "mod360pro": {
     "name": "Mod360pro",
-    "version": "0.0.59"
+    "version": "0.0.65"
   },
   "zippuzzle": {
     "name": "Zip Puzzle",
@@ -3874,5 +3874,9 @@
   "qkiya-links": {
     "name": "Links by Qkiya",
     "version": "0.0.4"
+  },
+  "modsub-status-info": {
+    "name": "modsub-status-info",
+    "version": "0.0.16"
   }
 }
