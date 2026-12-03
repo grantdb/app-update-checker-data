@@ -3910,5 +3910,13 @@
   "chess365-morphy": {
     "name": "Chess365 Puzzles",
     "version": "0.0.78"
+  },
+  "qkiya-kinship": {
+    "name": "Kinship by Qkiya",
+    "version": "0.0.7"
+  },
+  "mod-review-guard": {
+    "name": "Mod Review Guard",
+    "version": "0.0.6"
   }
 }
