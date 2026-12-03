@@ -3898,5 +3898,13 @@
   "rank-exe-game": {
     "name": "Rank.EXE",
     "version": "0.0.30"
+  },
+  "beingreviewed": {
+    "name": "Being Reviewed",
+    "version": "0.0.11"
+  },
+  "rugby-livescore": {
+    "name": "Rugby Livescore",
+    "version": "1.0.65"
   }
 }
