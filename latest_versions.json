@@ -3886,5 +3886,17 @@
   "community-showcase": {
     "name": "Community Showcase",
     "version": "0.0.4"
+  },
+  "thread-brawlers": {
+    "name": "Thread Brawlers",
+    "version": "0.0.34"
+  },
+  "create-my-maps": {
+    "name": "Create My Maps",
+    "version": "0.0.53"
+  },
+  "rank-exe-game": {
+    "name": "Rank.EXE",
+    "version": "0.0.30"
   }
 }
