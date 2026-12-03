@@ -3878,5 +3878,9 @@
   "modsub-status-info": {
     "name": "modsub-status-info",
     "version": "0.0.16"
+  },
+  "name-that-part-daily": {
+    "name": "Name That Part",
+    "version": "0.0.23"
   }
 }
