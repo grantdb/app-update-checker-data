@@ -3882,5 +3882,9 @@
   "name-that-part-daily": {
     "name": "Name That Part",
     "version": "0.0.23"
+  },
+  "community-showcase": {
+    "name": "Community Showcase",
+    "version": "0.0.4"
   }
 }
