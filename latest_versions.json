@@ -2221,7 +2221,7 @@
   },
   "battlevote": {
     "name": "Battle Vote",
-    "version": "0.0.9"
+    "version": "0.0.11"
   },
   "words-by-farber": {
     "name": "Words by Farber",
@@ -3922,5 +3922,9 @@
   "title-gallery": {
     "name": "PicHarbor",
     "version": "0.0.12"
+  },
+  "snake-circuit": {
+    "name": "snake-circuit",
+    "version": "0.0.14"
   }
 }
