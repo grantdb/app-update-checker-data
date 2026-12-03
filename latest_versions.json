@@ -3918,5 +3918,9 @@
   "mod-review-guard": {
     "name": "Mod Review Guard",
     "version": "0.0.6"
+  },
+  "title-gallery": {
+    "name": "PicHarbor",
+    "version": "0.0.12"
   }
 }
