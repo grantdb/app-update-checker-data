@@ -1693,7 +1693,7 @@
   },
   "pawdoku-mystery": {
     "name": "Pawdoku Mystery",
-    "version": "0.0.33"
+    "version": "0.0.36"
   },
   "spot-nation": {
     "name": "spot-nation",
@@ -3497,7 +3497,7 @@
   },
   "dice-battle-dev": {
     "name": "Dice Fight",
-    "version": "0.0.154"
+    "version": "0.0.155"
   },
   "frog-spawned": {
     "name": "Frog Spawned",
@@ -3906,5 +3906,9 @@
   "rugby-livescore": {
     "name": "Rugby Livescore",
     "version": "1.0.65"
+  },
+  "chess365-morphy": {
+    "name": "Chess365 Puzzles",
+    "version": "0.0.78"
   }
 }
