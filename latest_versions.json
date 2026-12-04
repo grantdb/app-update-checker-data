@@ -4030,5 +4030,29 @@
   "karmic-cards": {
     "name": "Karmic Cards",
     "version": "0.0.7"
+  },
+  "wordsash": {
+    "name": "WordSash",
+    "version": "0.0.5"
+  },
+  "ttokdoku": {
+    "name": "TtokDoku",
+    "version": "0.3.34"
+  },
+  "battle-of-the-blinds": {
+    "name": "Battle of the Blinds",
+    "version": "0.0.3"
+  },
+  "rentguessr": {
+    "name": "rentguessr",
+    "version": "1.0.21"
+  },
+  "bulbrush": {
+    "name": "BulbRush",
+    "version": "0.0.62"
+  },
+  "mailguardian3": {
+    "name": "Mail Guardian",
+    "version": "0.0.3"
   }
 }
