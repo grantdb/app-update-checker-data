@@ -3926,5 +3926,9 @@
   "snake-circuit": {
     "name": "snake-circuit",
     "version": "0.0.14"
+  },
+  "hell-shift": {
+    "name": "Hell-Shift",
+    "version": "0.0.11"
   }
 }
