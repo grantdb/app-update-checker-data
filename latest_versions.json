@@ -3990,5 +3990,17 @@
   "daily-tower": {
     "name": "Moonstack",
     "version": "0.0.5"
+  },
+  "top-of-the-heap": {
+    "name": "top-of-the-heap",
+    "version": "1.0.1"
+  },
+  "mod-lens": {
+    "name": "mod-lens",
+    "version": "0.0.14"
+  },
+  "plsdontdestroy": {
+    "name": "Please Don&#39;t Destroy",
+    "version": "1.0.22"
   }
 }
