@@ -3986,5 +3986,9 @@
   "barn-find-daily": {
     "name": "Barn Find",
     "version": "0.0.31"
+  },
+  "daily-tower": {
+    "name": "Moonstack",
+    "version": "0.0.5"
   }
 }
