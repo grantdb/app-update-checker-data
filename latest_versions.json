@@ -3930,5 +3930,25 @@
   "hell-shift": {
     "name": "Hell-Shift",
     "version": "0.0.11"
+  },
+  "levelupflair": {
+    "name": "LevelUp Flair",
+    "version": "0.0.14"
+  },
+  "rule-replacer": {
+    "name": "Alan&#39;s Rule Replacer",
+    "version": "0.1.4"
+  },
+  "bullshidolegends": {
+    "name": "bullshidolegends",
+    "version": "0.0.9"
+  },
+  "closest-to-the-pin": {
+    "name": "Closest to the Pin",
+    "version": "0.0.45"
+  },
+  "flip-match": {
+    "name": "Flip &amp; Match",
+    "version": "0.0.28"
   }
 }
