@@ -4066,5 +4066,13 @@
   "ring-escape": {
     "name": "Ring Escape",
     "version": "0.0.73"
+  },
+  "luge20xx": {
+    "name": "LUGE 2026",
+    "version": "0.0.98"
+  },
+  "holderhq": {
+    "name": "holderhq",
+    "version": "0.0.23"
   }
 }
