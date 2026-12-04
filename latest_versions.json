@@ -1,7 +1,7 @@
 {
   "bot-bouncer": {
     "name": "Bot Bouncer",
-    "version": "1.37.7"
+    "version": "1.37.37"
   },
   "comment-nuke": {
     "name": "Comment Mop",
@@ -17,7 +17,7 @@
   },
   "admin-tattler": {
     "name": "Admin Tattler",
-    "version": "0.9.3"
+    "version": "0.9.6"
   },
   "evasion-guard": {
     "name": "Evasion Guard",
@@ -1307,10 +1307,6 @@
     "name": "post-limiter",
     "version": "0.0.4"
   },
-  "drama-radar": {
-    "name": "drama-radar",
-    "version": "0.0.1"
-  },
   "my-music-poll": {
     "name": "my-music-poll",
     "version": "0.0.2"
@@ -1539,10 +1535,6 @@
     "name": "clashdle",
     "version": "0.0.10"
   },
-  "hexlifeapp": {
-    "name": "HexLife App",
-    "version": "0.0.8"
-  },
   "cfb-scores": {
     "name": "CFB Scoreboard App",
     "version": "0.0.95"
@@ -1570,10 +1562,6 @@
   "fillables-app": {
     "name": "Fillables",
     "version": "0.0.5"
-  },
-  "paperiumposter": {
-    "name": "paperiumposter",
-    "version": "0.0.2"
   },
   "adv-feeds": {
     "name": "ADV Feed Bot",
@@ -1811,10 +1799,6 @@
     "name": "Personal Prevent",
     "version": "0.0.1"
   },
-  "slidereveal-app": {
-    "name": "slidereveal-app",
-    "version": "0.0.19"
-  },
   "sumgrids": {
     "name": "sumgrids",
     "version": "0.0.144"
@@ -1923,10 +1907,6 @@
     "name": "OP Reply Enforcer (reply-timer)",
     "version": "3.1.2"
   },
-  "duplicate-guard": {
-    "name": "Duplicate Guard",
-    "version": "0.0.41"
-  },
   "kitty-dash": {
     "name": "Kitty Dash",
     "version": "0.0.26"
@@ -1983,21 +1963,9 @@
     "name": "Trove: Daily Personality Game",
     "version": "0.1.1"
   },
-  "card-cull": {
-    "name": "card-cull",
-    "version": "0.0.6"
-  },
-  "theboxofficegame": {
-    "name": "theboxofficegame",
-    "version": "0.0.3"
-  },
   "arushiji": {
     "name": "Arushi Ji",
     "version": "1.1.0"
-  },
-  "daily-void": {
-    "name": "daily-void",
-    "version": "0.0.7"
   },
   "mod-mailer-app": {
     "name": "Mod Mailer",
@@ -2038,10 +2006,6 @@
   "trace-race-game": {
     "name": "Trace Race",
     "version": "0.0.7"
-  },
-  "the-prisma": {
-    "name": "The PRISMA",
-    "version": "0.0.53"
   },
   "wikiappend": {
     "name": "WikiMate",
@@ -2103,14 +2067,6 @@
     "name": "Megathread Keeper",
     "version": "1.0.0"
   },
-  "paddleborn": {
-    "name": "paddleborn",
-    "version": "0.0.21"
-  },
-  "pepe-gachi": {
-    "name": "pepe-gachi",
-    "version": "0.0.12"
-  },
   "wikiscribe": {
     "name": "WikiScribe",
     "version": "1.0.2"
@@ -2155,10 +2111,6 @@
     "name": "Gritty Blocks",
     "version": "0.0.2"
   },
-  "insultguard": {
-    "name": "insultguard",
-    "version": "1.0.152"
-  },
   "reputibot": {
     "name": "ReputiBot - AI Trust Scoring for Mods",
     "version": "0.0.5"
@@ -2171,17 +2123,9 @@
     "name": "bit-drops",
     "version": "0.1.10"
   },
-  "redit-wrapped": {
-    "name": "redit-wrapped",
-    "version": "0.0.6"
-  },
   "find-path": {
     "name": "find-path",
     "version": "0.0.4"
-  },
-  "prism-panic": {
-    "name": "PrismPanic",
-    "version": "0.0.48"
   },
   "ebt-mute-on-ban": {
     "name": "Ban &amp; Purge",
@@ -2210,10 +2154,6 @@
   "marsentinel": {
     "name": "marsentinel",
     "version": "0.14.2"
-  },
-  "karrouet": {
-    "name": "karrouet",
-    "version": "0.0.6"
   },
   "blinkwords": {
     "name": "blinkwords",
@@ -2246,26 +2186,6 @@
   "daily-guess-arena": {
     "name": "daily-guess-arena",
     "version": "0.0.4"
-  },
-  "dataengprep": {
-    "name": "dataengprep",
-    "version": "0.0.26"
-  },
-  "raidpulse": {
-    "name": "raidpulse",
-    "version": "0.0.5"
-  },
-  "modsteward": {
-    "name": "modsteward",
-    "version": "1.0.2"
-  },
-  "stockmarketloop-hub": {
-    "name": "StockMarketLoop HUB",
-    "version": "0.0.4"
-  },
-  "worldcup-tables": {
-    "name": "worldcup-tables",
-    "version": "0.0.8"
   },
   "updatemebot": {
     "name": "UpdateMeBot",
@@ -2367,10 +2287,6 @@
     "name": "Goods Sort:PACKING PUZZLE",
     "version": "0.0.12"
   },
-  "escape-to-spire": {
-    "name": "escape-to-spire",
-    "version": "0.3.0"
-  },
   "pixreveal": {
     "name": "PixReveal: Guess the Pixel Art",
     "version": "0.0.13"
@@ -2382,10 +2298,6 @@
   "wriddler-game": {
     "name": "Wriddler",
     "version": "0.0.49"
-  },
-  "infinite-jumper": {
-    "name": "infinite-jumper",
-    "version": "0.0.5"
   },
   "rankd-judge": {
     "name": "rankd-judge",
@@ -2411,21 +2323,9 @@
     "name": "Nuzzle-The-Puzzle",
     "version": "0.16.63"
   },
-  "debate-league": {
-    "name": "debate-league",
-    "version": "0.0.66"
-  },
   "mod360pro": {
     "name": "Mod360pro",
     "version": "0.0.65"
-  },
-  "zippuzzle": {
-    "name": "Zip Puzzle",
-    "version": "0.0.30"
-  },
-  "escuchar-post": {
-    "name": "Lector de Texto - Text to Voice",
-    "version": "0.0.2"
   },
   "challenge-tracker": {
     "name": "challenge-tracker",
@@ -2435,17 +2335,9 @@
     "name": "My Solitaire Card Game",
     "version": "0.0.47"
   },
-  "karma-grid": {
-    "name": "karma-grid",
-    "version": "0.0.7"
-  },
   "karmuseum": {
     "name": "Karmuseum",
     "version": "0.0.7"
-  },
-  "epic-pong": {
-    "name": "Epic Pong",
-    "version": "0.0.2"
   },
   "cribbage-daily": {
     "name": "Cribbage Daily Hand",
@@ -2454,10 +2346,6 @@
   "repost-checker-bot": {
     "name": "Repost Checker",
     "version": "0.0.15"
-  },
-  "apex-predicts": {
-    "name": "apex-predicts",
-    "version": "0.0.20"
   },
   "eight-0fc": {
     "name": "eight-0fc",
@@ -2771,10 +2659,6 @@
     "name": "HotTake Poll",
     "version": "0.0.20"
   },
-  "keep-us-loud": {
-    "name": "Keep Us Loud - arena sports games for fans",
-    "version": "0.0.10"
-  },
   "sports-webapp": {
     "name": "Sports Live Matchrooms",
     "version": "0.0.17"
@@ -2815,25 +2699,9 @@
     "name": "lavaleap",
     "version": "0.0.16"
   },
-  "exitmymaze": {
-    "name": "exitmymaze",
-    "version": "0.0.19"
-  },
-  "screen-shot-bot": {
-    "name": "Screen Shot Bot",
-    "version": "1.0.86"
-  },
   "urjo-game": {
     "name": "Urjo",
     "version": "0.9.17"
-  },
-  "tg-bb-mkt": {
-    "name": "tg-bb-mkt",
-    "version": "0.0.3"
-  },
-  "modvitals": {
-    "name": "modvitals",
-    "version": "0.0.16"
   },
   "memory-matches": {
     "name": "Memory Match",
@@ -2847,10 +2715,6 @@
     "name": "zenqueue-mod",
     "version": "0.0.8"
   },
-  "make-to-ten": {
-    "name": "Make To Ten",
-    "version": "0.0.36"
-  },
   "tech-screen": {
     "name": "tech-screen",
     "version": "0.0.24"
@@ -2859,25 +2723,9 @@
     "name": "Pixel Kickers",
     "version": "0.0.63"
   },
-  "gem-rush-daily": {
-    "name": "Gem Rush",
-    "version": "0.0.7"
-  },
-  "mr-approve": {
-    "name": "mr-approve",
-    "version": "1.1.3"
-  },
-  "pickem-game": {
-    "name": "pickem-game",
-    "version": "0.0.28"
-  },
   "infinite-subs": {
     "name": "infinite-subs",
     "version": "0.1.7"
-  },
-  "the-daily-realm": {
-    "name": "The Daily Realm",
-    "version": "2.0.23"
   },
   "pokeleakbot3": {
     "name": "ModLookout",
@@ -2886,10 +2734,6 @@
   "tickerdrop": {
     "name": "tickerdrop",
     "version": "0.0.11"
-  },
-  "image-edit": {
-    "name": "Image Editor",
-    "version": "0.0.36"
   },
   "activestreamers": {
     "name": "Twitch Streamers &amp; Steam Price Preview",
@@ -2915,26 +2759,6 @@
     "name": "AmputatorBot",
     "version": "5.1.4"
   },
-  "gmepriceticker": {
-    "name": "Stock price ticker",
-    "version": "1.0.0"
-  },
-  "so-ordered": {
-    "name": "so-ordered",
-    "version": "1.0.1"
-  },
-  "pixelmatch3": {
-    "name": "Pixel Reveal",
-    "version": "0.0.89"
-  },
-  "splash-siege": {
-    "name": "splash-siege",
-    "version": "0.0.6"
-  },
-  "cash-ladder": {
-    "name": "cash-ladder",
-    "version": "0.0.9"
-  },
   "context-required-app": {
     "name": "context-required-app",
     "version": "0.0.11"
@@ -2947,17 +2771,9 @@
     "name": "MCJbot-dupe-delete",
     "version": "0.0.18"
   },
-  "answer-triage": {
-    "name": "answer-triage",
-    "version": "0.0.2"
-  },
   "crowdcurve": {
     "name": "crowdcurve",
     "version": "0.0.7"
-  },
-  "triviaforge": {
-    "name": "triviaforge",
-    "version": "1.0.7"
   },
   "flair-utility": {
     "name": "Flair Utility",
@@ -2983,10 +2799,6 @@
     "name": "Jigsaw.ug  Community Puzzles",
     "version": "0.0.35"
   },
-  "farfield-relay": {
-    "name": "Farfield Relay",
-    "version": "0.0.6"
-  },
   "cut-above-atelier": {
     "name": "Cut Above | EPHEMERAL",
     "version": "0.0.34"
@@ -3003,17 +2815,9 @@
     "name": "planetfall-game",
     "version": "0.0.84"
   },
-  "horcrux-game": {
-    "name": "horcrux-game",
-    "version": "0.0.1"
-  },
   "drive-it-63": {
     "name": "drive-it-63",
     "version": "0.0.7"
-  },
-  "twentyfour-points": {
-    "name": "Twenty-Four Points",
-    "version": "0.1.8"
   },
   "bubblegum-blitz": {
     "name": "bubblegum-blitz",
@@ -3027,25 +2831,9 @@
     "name": "bus-stop-jam",
     "version": "0.0.6"
   },
-  "escalationradar": {
-    "name": "escalationradar",
-    "version": "0.0.3"
-  },
   "memroulette": {
     "name": "MemeRoulette",
     "version": "0.0.5"
-  },
-  "puzzle-2048-game": {
-    "name": "puzzle-2048-game",
-    "version": "0.0.10"
-  },
-  "suhdokuh": {
-    "name": "suhdokuh",
-    "version": "0.0.68"
-  },
-  "speed-math": {
-    "name": "speed-math",
-    "version": "0.0.20"
   },
   "topiclingo-daily": {
     "name": "TopicLingo Daily",
@@ -3055,21 +2843,9 @@
     "name": "wiki-bridge",
     "version": "0.0.3"
   },
-  "sky-road": {
-    "name": "sky-road",
-    "version": "0.0.11"
-  },
-  "ssrmbctd": {
-    "name": "ssrmbctd",
-    "version": "0.0.5"
-  },
   "karabogabot": {
     "name": "KarabogaBot",
     "version": "1.0.0"
-  },
-  "vipcentral": {
-    "name": "VIP Central",
-    "version": "1.0.6"
   },
   "dental-site-check": {
     "name": "Dental Website Check",
@@ -3079,22 +2855,6 @@
     "name": "The Hampter That Ran",
     "version": "0.0.8"
   },
-  "worldflaggames": {
-    "name": "worldflaggames",
-    "version": "0.0.6"
-  },
-  "blob-drop": {
-    "name": "Blob Drop",
-    "version": "0.2.0"
-  },
-  "map-posts": {
-    "name": "map-posts",
-    "version": "0.0.15"
-  },
-  "mongotowers": {
-    "name": "MongoTowers",
-    "version": "0.0.40"
-  },
   "justgolfit": {
     "name": "Just Golf It",
     "version": "0.6.0"
@@ -3102,10 +2862,6 @@
   "evermutate": {
     "name": "evermutate",
     "version": "0.0.7"
-  },
-  "managemysub282": {
-    "name": "managemysub282",
-    "version": "0.0.3"
   },
   "updateflairmodaction": {
     "name": "Update Flair on Mod Action",
@@ -3495,10 +3251,6 @@
     "name": "MTG Deck Lab",
     "version": "0.0.10"
   },
-  "dice-battle-dev": {
-    "name": "Dice Fight",
-    "version": "0.0.155"
-  },
   "frog-spawned": {
     "name": "Frog Spawned",
     "version": "0.0.33"
@@ -3695,10 +3447,6 @@
     "name": "HuckID",
     "version": "0.0.15"
   },
-  "daily-math-problem": {
-    "name": "Daily Math Problem",
-    "version": "0.0.41"
-  },
   "crowd-boot": {
     "name": "Crowd Boot",
     "version": "0.0.12"
@@ -3755,26 +3503,6 @@
     "name": "active-users-only",
     "version": "1.0.2"
   },
-  "tilematch": {
-    "name": "tilematch",
-    "version": "0.5.0"
-  },
-  "word-strands": {
-    "name": "Daily Grid",
-    "version": "0.1.4"
-  },
-  "revelia-horoscop": {
-    "name": "Revelia Horoscope",
-    "version": "0.0.17"
-  },
-  "tilerush": {
-    "name": "Tile Rush",
-    "version": "0.0.30"
-  },
-  "spiredle": {
-    "name": "spiredle",
-    "version": "0.0.5"
-  },
   "fame-football": {
     "name": "Fame Football",
     "version": "0.0.3"
@@ -3791,10 +3519,6 @@
     "name": "Did It Beat the S&amp;P 500?",
     "version": "0.0.25"
   },
-  "puff-seige": {
-    "name": "Puff Siege",
-    "version": "0.0.9"
-  },
   "modgather": {
     "name": "ModGather",
     "version": "0.0.3"
@@ -3802,10 +3526,6 @@
   "build-quiz": {
     "name": "build-quiz",
     "version": "0.0.107"
-  },
-  "submissions-app": {
-    "name": "SubMissions",
-    "version": "0.0.22"
   },
   "hawker-hero": {
     "name": "Hawker Hero",
@@ -3823,37 +3543,9 @@
     "name": "sub-deep-dive",
     "version": "0.0.3"
   },
-  "the-debug-oracle": {
-    "name": "the-debug-oracle",
-    "version": "0.0.6"
-  },
-  "socialchecks": {
-    "name": "socialchecks",
-    "version": "0.0.18"
-  },
   "cromcall": {
     "name": "Cromcall",
     "version": "0.0.57"
-  },
-  "bouncestreak": {
-    "name": "BounceStreak",
-    "version": "0.7.0"
-  },
-  "greed-inc": {
-    "name": "GREED INC.",
-    "version": "0.0.12"
-  },
-  "wordburger-app": {
-    "name": "wordburger-app",
-    "version": "0.0.12"
-  },
-  "site-status-alerts": {
-    "name": "Site Status Alerts",
-    "version": "1.0.2"
-  },
-  "subredit-guessr": {
-    "name": "subredit-guessr",
-    "version": "0.0.8"
   },
   "miroh-lab": {
     "name": "miroh-lab",
@@ -3891,25 +3583,13 @@
     "name": "Thread Brawlers",
     "version": "0.0.34"
   },
-  "create-my-maps": {
-    "name": "Create My Maps",
-    "version": "0.0.53"
-  },
   "rank-exe-game": {
     "name": "Rank.EXE",
     "version": "0.0.30"
   },
-  "beingreviewed": {
-    "name": "Being Reviewed",
-    "version": "0.0.11"
-  },
   "rugby-livescore": {
     "name": "Rugby Livescore",
     "version": "1.0.65"
-  },
-  "chess365-morphy": {
-    "name": "Chess365 Puzzles",
-    "version": "0.0.78"
   },
   "qkiya-kinship": {
     "name": "Kinship by Qkiya",
@@ -3959,10 +3639,6 @@
     "name": "mystery-hooper",
     "version": "0.0.22"
   },
-  "daily-sweepd": {
-    "name": "Daily Sweepd",
-    "version": "1.0.10"
-  },
   "hindsight-game": {
     "name": "hindsight-game",
     "version": "0.0.6"
@@ -3970,10 +3646,6 @@
   "b00minb0x": {
     "name": "b00minb0x",
     "version": "0.0.6"
-  },
-  "immoraltrain": {
-    "name": "immoraltrain",
-    "version": "1.2.1"
   },
   "fillr-puzzle": {
     "name": "fillr-puzzle",
@@ -3998,10 +3670,6 @@
   "mod-lens": {
     "name": "mod-lens",
     "version": "0.0.14"
-  },
-  "plsdontdestroy": {
-    "name": "Please Don&#39;t Destroy",
-    "version": "1.0.22"
   },
   "us-stock-market": {
     "name": "The US Stock Market - S&amp;P , NASDAQ",
@@ -4062,10 +3730,6 @@
   "mindustry-bot": {
     "name": "Mindustry Tool",
     "version": "0.0.4"
-  },
-  "ring-escape": {
-    "name": "Ring Escape",
-    "version": "0.0.73"
   },
   "luge20xx": {
     "name": "LUGE 2026",
