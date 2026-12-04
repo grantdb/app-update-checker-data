@@ -3978,5 +3978,13 @@
   "fillr-puzzle": {
     "name": "fillr-puzzle",
     "version": "0.0.17"
+  },
+  "rules-hub-reply": {
+    "name": "rules-hub-reply",
+    "version": "0.0.21"
+  },
+  "barn-find-daily": {
+    "name": "Barn Find",
+    "version": "0.0.31"
   }
 }
