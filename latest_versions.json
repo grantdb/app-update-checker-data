@@ -4018,5 +4018,17 @@
   "only-op": {
     "name": "Only OP",
     "version": "0.0.7"
+  },
+  "clearestsignal": {
+    "name": "Clearest Signal",
+    "version": "1.1.13"
+  },
+  "number-math": {
+    "name": "Numble",
+    "version": "0.3.0"
+  },
+  "karmic-cards": {
+    "name": "Karmic Cards",
+    "version": "0.0.7"
   }
 }
