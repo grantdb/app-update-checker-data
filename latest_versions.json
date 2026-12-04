@@ -4002,5 +4002,21 @@
   "plsdontdestroy": {
     "name": "Please Don&#39;t Destroy",
     "version": "1.0.22"
+  },
+  "us-stock-market": {
+    "name": "The US Stock Market - S&amp;P , NASDAQ",
+    "version": "0.0.8"
+  },
+  "dicey-21": {
+    "name": "Dicey 21",
+    "version": "0.1.0"
+  },
+  "valcordia-space": {
+    "name": "Valcordia Space",
+    "version": "1.6.6"
+  },
+  "only-op": {
+    "name": "Only OP",
+    "version": "0.0.7"
   }
 }
