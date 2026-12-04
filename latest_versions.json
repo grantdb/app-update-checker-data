@@ -3950,5 +3950,17 @@
   "flip-match": {
     "name": "Flip &amp; Match",
     "version": "0.0.28"
+  },
+  "battlelexicons": {
+    "name": "BattleLexicons",
+    "version": "1.0.13"
+  },
+  "mystery-hooper": {
+    "name": "mystery-hooper",
+    "version": "0.0.22"
+  },
+  "daily-sweepd": {
+    "name": "Daily Sweepd",
+    "version": "1.0.10"
   }
 }
