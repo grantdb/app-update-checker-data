@@ -3970,5 +3970,13 @@
   "b00minb0x": {
     "name": "b00minb0x",
     "version": "0.0.6"
+  },
+  "immoraltrain": {
+    "name": "immoraltrain",
+    "version": "1.2.1"
+  },
+  "fillr-puzzle": {
+    "name": "fillr-puzzle",
+    "version": "0.0.17"
   }
 }
