@@ -4054,5 +4054,17 @@
   "mailguardian3": {
     "name": "Mail Guardian",
     "version": "0.0.3"
+  },
+  "nba-voting": {
+    "name": "nba-voting",
+    "version": "0.0.2"
+  },
+  "mindustry-bot": {
+    "name": "Mindustry Tool",
+    "version": "0.0.4"
+  },
+  "ring-escape": {
+    "name": "Ring Escape",
+    "version": "0.0.73"
   }
 }
