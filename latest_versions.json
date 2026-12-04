@@ -2897,7 +2897,7 @@
   },
   "block-down": {
     "name": "block-down",
-    "version": "0.0.69"
+    "version": "0.0.71"
   },
   "reveal-trap": {
     "name": "reveal-trap",
@@ -3962,5 +3962,13 @@
   "daily-sweepd": {
     "name": "Daily Sweepd",
     "version": "1.0.10"
+  },
+  "hindsight-game": {
+    "name": "hindsight-game",
+    "version": "0.0.6"
+  },
+  "b00minb0x": {
+    "name": "b00minb0x",
+    "version": "0.0.6"
   }
 }
