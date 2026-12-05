@@ -621,7 +621,7 @@
   },
   "cricket-match": {
     "name": "Cricket Match",
-    "version": "0.8.47"
+    "version": "0.8.51"
   },
   "dev-insights": {
     "name": "Dev Insights",
@@ -1985,7 +1985,7 @@
   },
   "feed-relay": {
     "name": "Feed Relay: Telegram, Slack, RSS, Discord alerts &amp; notifications",
-    "version": "0.0.4"
+    "version": "0.0.5"
   },
   "botditor": {
     "name": "Botditor",
