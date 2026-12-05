@@ -549,7 +549,7 @@
   },
   "globalscoreboard": {
     "name": "globalscoreboard",
-    "version": "0.1.52"
+    "version": "0.1.53"
   },
   "user-scorer": {
     "name": "User Scorer",
@@ -2189,7 +2189,7 @@
   },
   "updatemebot": {
     "name": "UpdateMeBot",
-    "version": "1.1.10"
+    "version": "1.1.11"
   },
   "listige-bot": {
     "name": "Listige",
