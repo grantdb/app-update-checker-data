@@ -3738,5 +3738,9 @@
   "holderhq": {
     "name": "holderhq",
     "version": "0.0.23"
+  },
+  "trusted-pass": {
+    "name": "Trusted Pass",
+    "version": "0.0.8"
   }
 }
