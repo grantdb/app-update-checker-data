@@ -913,7 +913,7 @@
   },
   "nhlgdtbot": {
     "name": "nhlgdtbot",
-    "version": "2.5.3"
+    "version": "2.6.1"
   },
   "verify-helper": {
     "name": "Verification Helper",
@@ -1629,7 +1629,7 @@
   },
   "moderator-sentient": {
     "name": "Moderator Sentient",
-    "version": "0.0.34"
+    "version": "0.0.35"
   },
   "tarot-cat-puzzle": {
     "name": "Tarot Cat Puzzle",
