@@ -1337,7 +1337,7 @@
   },
   "post-title-check": {
     "name": "Post Title Check",
-    "version": "0.0.92"
+    "version": "0.0.93"
   },
   "element-synergy": {
     "name": "Element Synergy",
@@ -1569,7 +1569,7 @@
   },
   "ahl-goalpost": {
     "name": "ahl-goalpost",
-    "version": "3.100.4"
+    "version": "4.0.0"
   },
   "miirps-app": {
     "name": "Miirps",
@@ -3742,5 +3742,9 @@
   "trusted-pass": {
     "name": "Trusted Pass",
     "version": "0.0.8"
+  },
+  "review-notifier": {
+    "name": "Review Notifier",
+    "version": "0.0.14"
   }
 }
