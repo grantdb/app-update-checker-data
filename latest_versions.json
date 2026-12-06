@@ -1553,7 +1553,7 @@
   },
   "nfl-scores": {
     "name": "NFL Scoreboard App",
-    "version": "0.0.177"
+    "version": "0.0.184"
   },
   "logiclens-larry": {
     "name": "Larry Logic - Mr. Logical Fallacy Detector",
@@ -1617,7 +1617,7 @@
   },
   "user-board": {
     "name": "User Board",
-    "version": "0.0.51"
+    "version": "0.0.52"
   },
   "banbunny-devvit": {
     "name": "BanBunny",
