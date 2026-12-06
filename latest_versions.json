@@ -1565,7 +1565,7 @@
   },
   "adv-feeds": {
     "name": "ADV Feed Bot",
-    "version": "0.0.22"
+    "version": "0.0.23"
   },
   "ahl-goalpost": {
     "name": "ahl-goalpost",
@@ -1973,7 +1973,7 @@
   },
   "adv-auto-moderator": {
     "name": "Automod ADV",
-    "version": "0.0.6"
+    "version": "0.0.8"
   },
   "pinned-hub": {
     "name": "pinned-hub",
