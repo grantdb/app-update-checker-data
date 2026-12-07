@@ -3746,5 +3746,9 @@
   "review-notifier": {
     "name": "Review Notifier",
     "version": "0.0.14"
+  },
+  "team-replies": {
+    "name": "Team Replies",
+    "version": "1.0.0"
   }
 }
