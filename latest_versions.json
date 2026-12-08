@@ -3045,7 +3045,7 @@
   },
   "hucontroll": {
     "name": "HUconTroll",
-    "version": "1.0.33"
+    "version": "1.0.46"
   },
   "modshield-bot": {
     "name": "modshield-bot",
@@ -3758,5 +3758,9 @@
   "livechatchannel": {
     "name": "livechatchannel",
     "version": "0.0.7"
+  },
+  "monsoon-soi": {
+    "name": "monsoon-soi",
+    "version": "0.0.2"
   }
 }
