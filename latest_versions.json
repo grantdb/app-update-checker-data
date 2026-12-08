@@ -3754,5 +3754,9 @@
   "welcome-bot-neo": {
     "name": "welcome-bot-neo",
     "version": "0.0.15"
+  },
+  "livechatchannel": {
+    "name": "livechatchannel",
+    "version": "0.0.7"
   }
 }
