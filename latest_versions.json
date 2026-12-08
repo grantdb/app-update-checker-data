@@ -3750,5 +3750,9 @@
   "team-replies": {
     "name": "Team Replies",
     "version": "1.0.0"
+  },
+  "welcome-bot-neo": {
+    "name": "welcome-bot-neo",
+    "version": "0.0.15"
   }
 }
