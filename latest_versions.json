@@ -2757,7 +2757,7 @@
   },
   "amputatorbot": {
     "name": "AmputatorBot",
-    "version": "5.1.4"
+    "version": "5.1.5"
   },
   "context-required-app": {
     "name": "context-required-app",
@@ -3557,7 +3557,7 @@
   },
   "pl---content": {
     "name": "pl-content",
-    "version": "0.0.13"
+    "version": "0.0.18"
   },
   "no-silent-removals": {
     "name": "No Silent Removals",
