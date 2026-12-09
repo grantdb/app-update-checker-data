@@ -3766,5 +3766,9 @@
   "community-scrapbook": {
     "name": "Community Scrapbook",
     "version": "0.1.11"
+  },
+  "sticky-comment-merge": {
+    "name": "sticky-comment-merge",
+    "version": "0.0.2"
   }
 }
