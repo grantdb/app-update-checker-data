@@ -2165,7 +2165,7 @@
   },
   "words-by-farber": {
     "name": "Words by Farber",
-    "version": "0.0.79"
+    "version": "0.0.81"
   },
   "adv-roundup": {
     "name": "ADV Subreddit Roundup",
@@ -3770,5 +3770,9 @@
   "sticky-comment-merge": {
     "name": "sticky-comment-merge",
     "version": "0.0.2"
+  },
+  "rateslider": {
+    "name": "rateslider",
+    "version": "0.0.3"
   }
 }
