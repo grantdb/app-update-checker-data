@@ -2508,7 +2508,7 @@
     "version": "0.0.128"
   },
   "chain-rules": {
-    "name": "chain-rules",
+    "name": "Chain Rules",
     "version": "1.5.1"
   },
   "rs-wiki-linker": {
@@ -3762,5 +3762,9 @@
   "monsoon-soi": {
     "name": "monsoon-soi",
     "version": "0.0.2"
+  },
+  "community-scrapbook": {
+    "name": "Community Scrapbook",
+    "version": "0.1.11"
   }
 }
