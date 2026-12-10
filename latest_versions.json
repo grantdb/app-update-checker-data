@@ -3854,5 +3854,25 @@
   "format-guard": {
     "name": "format-guard",
     "version": "0.0.73"
+  },
+  "solar-calculator": {
+    "name": "solar-calculator",
+    "version": "0.0.209"
+  },
+  "auracouncil": {
+    "name": "auracouncil",
+    "version": "0.0.13"
+  },
+  "spyshot001": {
+    "name": "SpyShot",
+    "version": "0.0.17"
+  },
+  "bad-cards-game": {
+    "name": "Bad Cards",
+    "version": "0.0.104"
+  },
+  "streak-club": {
+    "name": "Streak Club",
+    "version": "0.0.38"
   }
 }
