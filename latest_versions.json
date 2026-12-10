@@ -3790,5 +3790,21 @@
   "sliding-snake": {
     "name": "Sliding Snakes",
     "version": "0.0.8"
+  },
+  "chess-board": {
+    "name": "chess-board",
+    "version": "0.0.157"
+  },
+  "word-shards-game": {
+    "name": "word-shards-game",
+    "version": "0.0.2"
+  },
+  "cyber-pong": {
+    "name": "Cyber Pong",
+    "version": "0.0.7"
+  },
+  "juzzle-jigsaw-puzzle": {
+    "name": "Juzzle: Jigsaw Puzzle",
+    "version": "0.0.11"
   }
 }
