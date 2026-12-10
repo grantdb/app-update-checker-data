@@ -3625,7 +3625,7 @@
   },
   "closest-to-the-pin": {
     "name": "Closest to the Pin",
-    "version": "0.0.45"
+    "version": "0.0.46"
   },
   "flip-match": {
     "name": "Flip &amp; Match",
@@ -3782,5 +3782,13 @@
   "glowsmith": {
     "name": "glowsmith",
     "version": "0.0.4"
+  },
+  "brain-master-puzzle": {
+    "name": "brain-master-puzzle",
+    "version": "0.0.3"
+  },
+  "sliding-snake": {
+    "name": "Sliding Snakes",
+    "version": "0.0.8"
   }
 }
