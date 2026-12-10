@@ -209,7 +209,7 @@
   },
   "social-blacklist": {
     "name": "Social-Blacklist",
-    "version": "0.0.59"
+    "version": "0.0.62"
   },
   "sport-scoreboard": {
     "name": "NFL Football Scoreboard",
@@ -328,7 +328,7 @@
     "version": "0.0.74"
   },
   "ranker-app": {
-    "name": "Interactive Posts",
+    "name": "Interactive Posts by Qkiya",
     "version": "0.0.165"
   },
   "ratelimit-bot": {
