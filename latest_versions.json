@@ -3806,5 +3806,29 @@
   "juzzle-jigsaw-puzzle": {
     "name": "Juzzle: Jigsaw Puzzle",
     "version": "0.0.11"
+  },
+  "treasure-grid": {
+    "name": "treasure-grid",
+    "version": "0.0.145"
+  },
+  "playpixelbeads": {
+    "name": "Pixel Beads",
+    "version": "0.0.290"
+  },
+  "scanlock": {
+    "name": "scanlock",
+    "version": "0.0.3"
+  },
+  "duetop-app": {
+    "name": "duetop-app",
+    "version": "0.0.6"
+  },
+  "daily-hoops": {
+    "name": "Daily Hoops",
+    "version": "0.0.6"
+  },
+  "mod-aegis": {
+    "name": "AegisMod",
+    "version": "0.0.5"
   }
 }
