@@ -29,7 +29,7 @@
   },
   "modmail-userinfo": {
     "name": "Modmail Quick User Summary",
-    "version": "1.9.0"
+    "version": "1.9.1"
   },
   "hive-protect": {
     "name": "Hive Protector",
@@ -45,7 +45,7 @@
   },
   "community-home": {
     "name": "Community Home",
-    "version": "1.5.6"
+    "version": "1.5.13"
   },
   "banhammerapp": {
     "name": "Banhammer",
