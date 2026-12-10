@@ -3898,5 +3898,9 @@
   "guesstheelogame": {
     "name": "Guess the Elo",
     "version": "0.0.4"
+  },
+  "prismfallgame": {
+    "name": "Prismfall",
+    "version": "0.0.12"
   }
 }
