@@ -3830,5 +3830,29 @@
   "mod-aegis": {
     "name": "AegisMod",
     "version": "0.0.5"
+  },
+  "three-of-six": {
+    "name": "Three of Six",
+    "version": "0.0.5"
+  },
+  "stargate-trivia": {
+    "name": "stargate-trivia",
+    "version": "0.0.133"
+  },
+  "post-flair-ratio": {
+    "name": "post-flair-ratio",
+    "version": "1.0.1"
+  },
+  "neon-chess": {
+    "name": "Neon Chess",
+    "version": "0.0.18"
+  },
+  "salary-higher-lower": {
+    "name": "Salary: Higher or Lower?",
+    "version": "0.0.10"
+  },
+  "format-guard": {
+    "name": "format-guard",
+    "version": "0.0.73"
   }
 }
