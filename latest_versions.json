@@ -3774,5 +3774,13 @@
   "rateslider": {
     "name": "rateslider",
     "version": "0.0.3"
+  },
+  "chain-reaction-game": {
+    "name": "Chain Reaction",
+    "version": "1.2.0"
+  },
+  "glowsmith": {
+    "name": "glowsmith",
+    "version": "0.0.4"
   }
 }
