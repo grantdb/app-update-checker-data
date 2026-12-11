@@ -633,7 +633,7 @@
   },
   "post-limits-bot": {
     "name": "Post Limits Bot",
-    "version": "0.0.31"
+    "version": "1.0.0"
   },
   "findcrosspost": {
     "name": "Find Repost(Crosspost)",
@@ -1529,7 +1529,7 @@
   },
   "cfb-scores": {
     "name": "CFB Scoreboard App",
-    "version": "0.0.100"
+    "version": "0.0.110"
   },
   "fairgiveaway": {
     "name": "fairgiveaway",
