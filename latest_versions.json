@@ -1273,7 +1273,7 @@
   },
   "nhl-goalpost": {
     "name": "nhl-goalpost",
-    "version": "4.0.0"
+    "version": "4.6.2"
   },
   "huddle-mod": {
     "name": "Huddle",
@@ -1445,7 +1445,7 @@
   },
   "ai-checker": {
     "name": "AI Checker",
-    "version": "0.0.91"
+    "version": "0.0.93"
   },
   "dejarepost": {
     "name": "Deja Repost",
