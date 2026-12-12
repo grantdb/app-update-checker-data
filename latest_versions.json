@@ -1917,7 +1917,7 @@
   },
   "brigade-alarm": {
     "name": "Brigade Alarm",
-    "version": "0.0.8"
+    "version": "0.0.9"
   },
   "namescore": {
     "name": "NameScore  Live Football / Soccer Scores &amp; Match Threads",
@@ -2017,7 +2017,7 @@
   },
   "ncaa-scores": {
     "name": "NCAA Basketball Scoreboard",
-    "version": "0.0.44"
+    "version": "0.0.48"
   },
   "financecalculator": {
     "name": "Finance Calculator",
