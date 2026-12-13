@@ -1297,7 +1297,7 @@
   },
   "strikeledger": {
     "name": "strikeledger",
-    "version": "1.3.4"
+    "version": "1.3.6"
   },
   "dice-daemon": {
     "name": "Dice Daemon",
@@ -1721,7 +1721,7 @@
   },
   "pwhl-goalpost": {
     "name": "pwhl-goalpost",
-    "version": "4.0.0"
+    "version": "4.6.2"
   },
   "mochi-mochi-donuts": {
     "name": "Mochi Mochi Donuts",
