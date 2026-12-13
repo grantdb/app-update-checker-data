@@ -1533,7 +1533,7 @@
   },
   "fairgiveaway": {
     "name": "fairgiveaway",
-    "version": "0.0.20"
+    "version": "0.0.24"
   },
   "det-scramble": {
     "name": "Detective Scramble",
@@ -2037,7 +2037,7 @@
   },
   "queueclue": {
     "name": "QueueClue",
-    "version": "0.0.25"
+    "version": "0.0.27"
   },
   "flair-extender": {
     "name": "Flair Forge",
@@ -3510,5 +3510,9 @@
   "prismfallgame": {
     "name": "Prismfall",
     "version": "0.0.12"
+  },
+  "maps-of-places": {
+    "name": "maps-of-places",
+    "version": "0.0.16"
   }
 }
