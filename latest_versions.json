@@ -2129,7 +2129,7 @@
   },
   "chl-goalpost": {
     "name": "chl-goalpost",
-    "version": "4.0.0"
+    "version": "4.6.2"
   },
   "giveawayapp": {
     "name": "Giveaway Maker",
@@ -3389,7 +3389,7 @@
   },
   "welcome-bot-neo": {
     "name": "welcome-bot-neo",
-    "version": "0.0.15"
+    "version": "0.0.16"
   },
   "livechatchannel": {
     "name": "livechatchannel",
