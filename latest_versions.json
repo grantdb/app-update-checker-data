@@ -3514,5 +3514,13 @@
   "maps-of-places": {
     "name": "maps-of-places",
     "version": "0.0.16"
+  },
+  "trolleyproblemm": {
+    "name": "The Trolley Problem",
+    "version": "2.9.8"
+  },
+  "sportvantaclub": {
+    "name": "sportvantaclub",
+    "version": "0.0.8"
   }
 }
