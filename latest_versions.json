@@ -2389,7 +2389,7 @@
   },
   "chain-rules": {
     "name": "Chain Rules",
-    "version": "1.5.1"
+    "version": "2.0.0"
   },
   "rs-wiki-linker": {
     "name": "RS Wiki Linker",
@@ -3401,7 +3401,7 @@
   },
   "community-scrapbook": {
     "name": "Community Scrapbook",
-    "version": "0.1.11"
+    "version": "0.1.12"
   },
   "sticky-comment-merge": {
     "name": "sticky-comment-merge",
@@ -3522,5 +3522,13 @@
   "sportvantaclub": {
     "name": "sportvantaclub",
     "version": "0.0.8"
+  },
+  "fortnite-app": {
+    "name": "Fortnite on Reddit",
+    "version": "0.0.3"
+  },
+  "qkiya-reveal": {
+    "name": "Reveal it by Qkiya",
+    "version": "0.0.10"
   }
 }
