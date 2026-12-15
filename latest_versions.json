@@ -3530,5 +3530,9 @@
   "qkiya-reveal": {
     "name": "Reveal it by Qkiya",
     "version": "0.0.10"
+  },
+  "audd-song-id": {
+    "name": "Song ID",
+    "version": "0.0.46"
   }
 }
