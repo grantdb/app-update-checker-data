@@ -3405,7 +3405,7 @@
   },
   "sticky-comment-merge": {
     "name": "sticky-comment-merge",
-    "version": "0.0.2"
+    "version": "0.0.3"
   },
   "rateslider": {
     "name": "rateslider",
@@ -3534,5 +3534,9 @@
   "audd-song-id": {
     "name": "Song ID",
     "version": "0.0.46"
+  },
+  "three-words-game": {
+    "name": "Three Words",
+    "version": "0.0.5"
   }
 }
