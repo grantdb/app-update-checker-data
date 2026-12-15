@@ -3538,5 +3538,13 @@
   "three-words-game": {
     "name": "Three Words",
     "version": "0.0.5"
+  },
+  "welcome-mat-app": {
+    "name": "Welcome Mat",
+    "version": "0.0.8"
+  },
+  "modlog-digest": {
+    "name": "modlog-digest",
+    "version": "0.0.6"
   }
 }
