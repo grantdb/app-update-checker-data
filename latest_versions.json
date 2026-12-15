@@ -1673,7 +1673,7 @@
   },
   "pawdoku-mystery": {
     "name": "Pawdoku Mystery",
-    "version": "0.0.38"
+    "version": "0.0.39"
   },
   "spot-nation": {
     "name": "spot-nation",
@@ -2493,7 +2493,7 @@
   },
   "home-crowd": {
     "name": "Home Crowd",
-    "version": "0.0.35"
+    "version": "0.0.39"
   },
   "pomodorotime": {
     "name": "Pomodoro Timer",
@@ -3221,7 +3221,7 @@
   },
   "mindtheword": {
     "name": "mindtheword",
-    "version": "0.0.1"
+    "version": "0.1.18"
   },
   "burger-merger": {
     "name": "Burger Merger",
