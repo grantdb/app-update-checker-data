@@ -3734,5 +3734,25 @@
   "spiredle": {
     "name": "spiredle",
     "version": "0.0.5"
+  },
+  "pixelmatch3": {
+    "name": "Pixel Reveal",
+    "version": "0.0.96"
+  },
+  "tilerush": {
+    "name": "Tile Rush",
+    "version": "0.0.30"
+  },
+  "paperiumposter": {
+    "name": "paperiumposter",
+    "version": "0.0.2"
+  },
+  "reply-coach": {
+    "name": "reply-coach",
+    "version": "0.0.3"
+  },
+  "w0uld-u-rath3r": {
+    "name": "w0uld-u-rath3r",
+    "version": "0.0.3"
   }
 }
