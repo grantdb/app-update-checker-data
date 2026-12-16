@@ -3610,5 +3610,21 @@
   "daily-math-problem": {
     "name": "Daily Math Problem",
     "version": "0.0.224"
+  },
+  "play-by-photo": {
+    "name": "Play by Photo",
+    "version": "1.5.0"
+  },
+  "lieordiegame": {
+    "name": "Lie or Die",
+    "version": "0.0.41"
+  },
+  "wr-bot": {
+    "name": "wr-bot",
+    "version": "0.0.5"
+  },
+  "trivia-hub": {
+    "name": "Trivia Hub",
+    "version": "0.0.20"
   }
 }
