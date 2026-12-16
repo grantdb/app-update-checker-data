@@ -3586,5 +3586,17 @@
   "the-daily-realm": {
     "name": "The Daily Realm",
     "version": "2.0.23"
+  },
+  "test-tracker": {
+    "name": "TestTracker",
+    "version": "0.0.9"
+  },
+  "subredit-guessr": {
+    "name": "subredit-guessr",
+    "version": "0.0.8"
+  },
+  "smilestetris": {
+    "name": "smilestetris",
+    "version": "0.0.13"
   }
 }
