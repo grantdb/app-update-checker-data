@@ -3678,5 +3678,9 @@
   "beingreviewed": {
     "name": "Being Reviewed",
     "version": "0.0.11"
+  },
+  "repeat-comm-bot": {
+    "name": "repeat-comm-bot",
+    "version": "0.0.2"
   }
 }
