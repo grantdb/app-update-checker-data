@@ -3666,5 +3666,17 @@
   "daily-gridlock": {
     "name": "Daily Gridlock",
     "version": "0.0.11"
+  },
+  "daily9golf": {
+    "name": "Daily 9",
+    "version": "0.0.17"
+  },
+  "crickettrivia": {
+    "name": "crickettrivia",
+    "version": "0.0.26"
+  },
+  "beingreviewed": {
+    "name": "Being Reviewed",
+    "version": "0.0.11"
   }
 }
