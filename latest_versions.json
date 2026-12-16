@@ -3722,5 +3722,17 @@
   "pickvers": {
     "name": "pickvers",
     "version": "0.15.73"
+  },
+  "tilematch": {
+    "name": "tilematch",
+    "version": "0.5.0"
+  },
+  "flair-picker": {
+    "name": "flair-picker",
+    "version": "0.4.3"
+  },
+  "spiredle": {
+    "name": "spiredle",
+    "version": "0.0.5"
   }
 }
