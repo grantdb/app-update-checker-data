@@ -3634,5 +3634,25 @@
   "textingtheorybot": {
     "name": "Texting Theory Bot",
     "version": "3.50.5"
+  },
+  "wordburger-app": {
+    "name": "wordburger-app",
+    "version": "0.0.12"
+  },
+  "super-charts": {
+    "name": "Super Charts",
+    "version": "0.0.26"
+  },
+  "zippuzzle": {
+    "name": "Zip Puzzle",
+    "version": "0.0.30"
+  },
+  "whoknowsmamm": {
+    "name": "whoknowsmamm",
+    "version": "0.0.20"
+  },
+  "munsterbot": {
+    "name": "MunsterBot",
+    "version": "0.0.68"
   }
 }
