@@ -3441,7 +3441,7 @@
   },
   "playpixelbeads": {
     "name": "Pixel Beads",
-    "version": "0.0.290"
+    "version": "0.0.299"
   },
   "scanlock": {
     "name": "scanlock",
@@ -3690,5 +3690,17 @@
   "shihabworldrun": {
     "name": "Heroes World Run",
     "version": "0.0.6"
+  },
+  "karmabattle26": {
+    "name": "Karma Battle",
+    "version": "0.0.10"
+  },
+  "drumroll-giveaways": {
+    "name": "Drumroll  Giveaways &amp; Raffles",
+    "version": "0.0.8"
+  },
+  "link-scanner": {
+    "name": "Link Scanner",
+    "version": "1.0.0"
   }
 }
