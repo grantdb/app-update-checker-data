@@ -3570,5 +3570,21 @@
   "linux-quest": {
     "name": "Linux Quest",
     "version": "0.0.137"
+  },
+  "bye-bye-ducks": {
+    "name": "Bye Bye Ducks",
+    "version": "0.8.1"
+  },
+  "recidivistsentinel": {
+    "name": "Recidivist Sentinel",
+    "version": "0.0.35"
+  },
+  "greed-inc": {
+    "name": "GREED INC.",
+    "version": "0.0.12"
+  },
+  "the-daily-realm": {
+    "name": "The Daily Realm",
+    "version": "2.0.23"
   }
 }
