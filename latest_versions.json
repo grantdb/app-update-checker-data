@@ -3626,5 +3626,13 @@
   "trivia-hub": {
     "name": "Trivia Hub",
     "version": "0.0.20"
+  },
+  "khl-matchday": {
+    "name": "khl-matchday",
+    "version": "0.0.10"
+  },
+  "textingtheorybot": {
+    "name": "Texting Theory Bot",
+    "version": "3.50.5"
   }
 }
