@@ -3682,5 +3682,13 @@
   "repeat-comm-bot": {
     "name": "repeat-comm-bot",
     "version": "0.0.2"
+  },
+  "ou-helper-bot": {
+    "name": "ou-helper-bot",
+    "version": "0.1.2"
+  },
+  "shihabworldrun": {
+    "name": "Heroes World Run",
+    "version": "0.0.6"
   }
 }
