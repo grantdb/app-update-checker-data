@@ -3598,5 +3598,17 @@
   "smilestetris": {
     "name": "smilestetris",
     "version": "0.0.13"
+  },
+  "site-status-alerts": {
+    "name": "Site Status Alerts",
+    "version": "1.0.2"
+  },
+  "tennistrivia": {
+    "name": "tennistrivia",
+    "version": "0.0.8"
+  },
+  "daily-math-problem": {
+    "name": "Daily Math Problem",
+    "version": "0.0.224"
   }
 }
