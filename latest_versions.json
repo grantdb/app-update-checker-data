@@ -2213,7 +2213,7 @@
   },
   "goods-sort-packing": {
     "name": "Goods Sort:PACKING PUZZLE",
-    "version": "0.0.12"
+    "version": "0.0.14"
   },
   "rankd-judge": {
     "name": "rankd-judge",
@@ -3714,5 +3714,13 @@
   "escape-to-spire": {
     "name": "escape-to-spire",
     "version": "0.3.0"
+  },
+  "sudokugame": {
+    "name": "Sudoku",
+    "version": "0.0.47"
+  },
+  "pickvers": {
+    "name": "pickvers",
+    "version": "0.15.73"
   }
 }
