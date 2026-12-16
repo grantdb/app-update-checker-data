@@ -3317,7 +3317,7 @@
   },
   "closest-to-the-pin": {
     "name": "Closest to the Pin",
-    "version": "0.0.46"
+    "version": "0.0.49"
   },
   "flip-match": {
     "name": "Flip &amp; Match",
@@ -3654,5 +3654,17 @@
   "munsterbot": {
     "name": "MunsterBot",
     "version": "0.0.68"
+  },
+  "riftboundfetcher": {
+    "name": "riftboundfetcher",
+    "version": "0.1.25"
+  },
+  "provincials-app": {
+    "name": "provincials-app",
+    "version": "0.0.9"
+  },
+  "daily-gridlock": {
+    "name": "Daily Gridlock",
+    "version": "0.0.11"
   }
 }
