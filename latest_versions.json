@@ -621,7 +621,7 @@
   },
   "cricket-match": {
     "name": "Cricket Match",
-    "version": "0.8.57"
+    "version": "0.8.60"
   },
   "dev-insights": {
     "name": "Dev Insights",
@@ -3478,5 +3478,9 @@
   "paperiumposter": {
     "name": "paperiumposter",
     "version": "0.0.2"
+  },
+  "swapbot": {
+    "name": "SwapBot",
+    "version": "0.0.23"
   }
 }
