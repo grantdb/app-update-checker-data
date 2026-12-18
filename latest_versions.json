@@ -1269,7 +1269,7 @@
   },
   "nhl-goalpost": {
     "name": "nhl-goalpost",
-    "version": "4.6.2"
+    "version": "4.9.3"
   },
   "huddle-mod": {
     "name": "Huddle",
@@ -1441,7 +1441,7 @@
   },
   "ai-checker": {
     "name": "AI Checker",
-    "version": "0.0.93"
+    "version": "0.0.94"
   },
   "dejarepost": {
     "name": "Deja Repost",
@@ -1521,7 +1521,7 @@
   },
   "cfb-scores": {
     "name": "CFB Scoreboard App",
-    "version": "0.0.110"
+    "version": "0.0.114"
   },
   "fairgiveaway": {
     "name": "fairgiveaway",
