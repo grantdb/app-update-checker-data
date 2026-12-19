@@ -1477,7 +1477,7 @@
   },
   "trustnet-mod": {
     "name": "trustnet-mod",
-    "version": "0.0.40"
+    "version": "1.0.0"
   },
   "guessthebreed": {
     "name": "guessthebreed",
@@ -1713,7 +1713,7 @@
   },
   "pwhl-goalpost": {
     "name": "pwhl-goalpost",
-    "version": "4.6.2"
+    "version": "4.9.3"
   },
   "mochi-mochi-donuts": {
     "name": "Mochi Mochi Donuts",
@@ -2589,7 +2589,7 @@
   },
   "app-update-checker": {
     "name": "App Update Checker",
-    "version": "0.0.90"
+    "version": "0.0.91"
   },
   "arrowpuzzle": {
     "name": "Amaze Flow",
