@@ -1553,7 +1553,7 @@
   },
   "ahl-goalpost": {
     "name": "ahl-goalpost",
-    "version": "4.6.2"
+    "version": "4.9.3"
   },
   "miirps-app": {
     "name": "Miirps",
@@ -1953,7 +1953,7 @@
   },
   "a-news-bot": {
     "name": "News Games Releases",
-    "version": "0.0.41"
+    "version": "0.0.50"
   },
   "dicedaemon": {
     "name": "dicedaemon",
