@@ -1101,7 +1101,7 @@
   },
   "ninigrams-game": {
     "name": "Ninigrams",
-    "version": "0.1.77"
+    "version": "0.1.79"
   },
   "ratio-bobo": {
     "name": "Ratio! Bobobo! Motivate your users to contribute on some specific flair.",
@@ -1725,7 +1725,7 @@
   },
   "pinned-menuboard": {
     "name": "Pinned Menuboard",
-    "version": "0.0.95"
+    "version": "0.0.96"
   },
   "solitaireclassic": {
     "name": "Daily Solitaire",
