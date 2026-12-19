@@ -2593,7 +2593,7 @@
   },
   "arrowpuzzle": {
     "name": "Amaze Flow",
-    "version": "0.0.371"
+    "version": "0.0.373"
   },
   "subvote-polls": {
     "name": "subvote-polls",
@@ -3482,5 +3482,9 @@
   "swapbot": {
     "name": "SwapBot",
     "version": "0.0.23"
+  },
+  "rate-exe-game": {
+    "name": "RATE.EXE",
+    "version": "0.0.16"
   }
 }
