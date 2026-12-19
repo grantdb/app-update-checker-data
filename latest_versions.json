@@ -997,7 +997,7 @@
   },
   "xcancel-linker": {
     "name": "X Mirror Linker",
-    "version": "0.0.15"
+    "version": "0.0.17"
   },
   "reputation-flair": {
     "name": "reputation-flair",
@@ -1121,7 +1121,7 @@
   },
   "hestia-listens": {
     "name": "Hestia",
-    "version": "1.6.1"
+    "version": "2.0.4"
   },
   "ci-pixelary": {
     "name": "ci-pixelary",
