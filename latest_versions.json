@@ -1893,7 +1893,7 @@
   },
   "wordy-bunch": {
     "name": "Wordy Bunch",
-    "version": "3.5.11"
+    "version": "3.5.22"
   },
   "brigade-alarm": {
     "name": "Brigade Alarm",
@@ -2269,7 +2269,7 @@
   },
   "mini-racer": {
     "name": "Mini Racer",
-    "version": "2.9.11"
+    "version": "2.9.15"
   },
   "vibe-mod": {
     "name": "vibe-mod",
@@ -2361,7 +2361,7 @@
   },
   "patchpulseapp": {
     "name": "PatchPulse",
-    "version": "0.0.46"
+    "version": "0.0.52"
   },
   "meltdown-room": {
     "name": "meltdown-room",
