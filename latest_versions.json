@@ -1729,7 +1729,7 @@
   },
   "solitaireclassic": {
     "name": "Daily Solitaire",
-    "version": "0.5.110"
+    "version": "0.5.114"
   },
   "threadboard": {
     "name": "threadboard",
@@ -2773,7 +2773,7 @@
   },
   "game-aint-real": {
     "name": "AIn&#39;t Real",
-    "version": "2.7.0"
+    "version": "2.7.2"
   },
   "scary-adventures": {
     "name": "Scary Adventures",
@@ -3494,5 +3494,9 @@
   "modconnect": {
     "name": "ModConnect",
     "version": "0.0.10"
+  },
+  "community-referendum": {
+    "name": "Community Referendum",
+    "version": "1.0.0"
   }
 }
