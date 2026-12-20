@@ -2089,7 +2089,7 @@
   },
   "chl-goalpost": {
     "name": "chl-goalpost",
-    "version": "4.6.2"
+    "version": "4.9.3"
   },
   "giveawayapp": {
     "name": "Giveaway Maker",
@@ -2189,7 +2189,7 @@
   },
   "mod360pro": {
     "name": "Mod360pro",
-    "version": "0.0.77"
+    "version": "0.0.82"
   },
   "karmuseum": {
     "name": "Karmuseum",
@@ -3486,5 +3486,9 @@
   "rate-exe-game": {
     "name": "RATE.EXE",
     "version": "0.0.16"
+  },
+  "crosspost-limiter": {
+    "name": "Crosspost/Repost Limiter",
+    "version": "0.0.8"
   }
 }
