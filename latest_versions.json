@@ -3490,5 +3490,9 @@
   "crosspost-limiter": {
     "name": "Crosspost/Repost Limiter",
     "version": "0.0.8"
+  },
+  "modconnect": {
+    "name": "ModConnect",
+    "version": "0.0.10"
   }
 }
