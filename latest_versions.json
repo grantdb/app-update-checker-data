@@ -2521,7 +2521,7 @@
   },
   "context-required-app": {
     "name": "context-required-app",
-    "version": "0.0.12"
+    "version": "0.0.13"
   },
   "modmail-regex-ban": {
     "name": "Modmail Regex Ban",
